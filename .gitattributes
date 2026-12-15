@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.pdf binary
+*.esurmodel binary
+*.csv -text
+*.zip binary

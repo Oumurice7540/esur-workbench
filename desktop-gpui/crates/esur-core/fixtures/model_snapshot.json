@@ -1,0 +1,1483 @@
+{
+  "fields": [
+    {
+      "name": "hage_y",
+      "displayName": "年齡",
+      "type": "numeric",
+      "unit": "歲",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_etgcs",
+      "displayName": "GCS 總分",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_etrts",
+      "displayName": "RTS 分數",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_hurt",
+      "displayName": "疼痛分數",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "VS_hbp1",
+      "displayName": "收縮壓 1",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp1",
+      "displayName": "舒張壓 1",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse1",
+      "displayName": "脈搏 1",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper1",
+      "displayName": "體溫 1",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe1",
+      "displayName": "呼吸速率 1",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo21",
+      "displayName": "血氧飽和度 1",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp2",
+      "displayName": "收縮壓 2",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp2",
+      "displayName": "舒張壓 2",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse2",
+      "displayName": "脈搏 2",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper2",
+      "displayName": "體溫 2",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe2",
+      "displayName": "呼吸速率 2",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo22",
+      "displayName": "血氧飽和度 2",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp3",
+      "displayName": "收縮壓 3",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp3",
+      "displayName": "舒張壓 3",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse3",
+      "displayName": "脈搏 3",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper3",
+      "displayName": "體溫 3",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe3",
+      "displayName": "呼吸速率 3",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo23",
+      "displayName": "血氧飽和度 3",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp4",
+      "displayName": "收縮壓 4",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp4",
+      "displayName": "舒張壓 4",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse4",
+      "displayName": "脈搏 4",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper4",
+      "displayName": "體溫 4",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe4",
+      "displayName": "呼吸速率 4",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo24",
+      "displayName": "血氧飽和度 4",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp5",
+      "displayName": "收縮壓 5",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp5",
+      "displayName": "舒張壓 5",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse5",
+      "displayName": "脈搏 5",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper5",
+      "displayName": "體溫 5",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe5",
+      "displayName": "呼吸速率 5",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo25",
+      "displayName": "血氧飽和度 5",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp6",
+      "displayName": "收縮壓 6",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp6",
+      "displayName": "舒張壓 6",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse6",
+      "displayName": "脈搏 6",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper6",
+      "displayName": "體溫 6",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe6",
+      "displayName": "呼吸速率 6",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo26",
+      "displayName": "血氧飽和度 6",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp7",
+      "displayName": "收縮壓 7",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp7",
+      "displayName": "舒張壓 7",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse7",
+      "displayName": "脈搏 7",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper7",
+      "displayName": "體溫 7",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe7",
+      "displayName": "呼吸速率 7",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo27",
+      "displayName": "血氧飽和度 7",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp8",
+      "displayName": "收縮壓 8",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp8",
+      "displayName": "舒張壓 8",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse8",
+      "displayName": "脈搏 8",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper8",
+      "displayName": "體溫 8",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe8",
+      "displayName": "呼吸速率 8",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo28",
+      "displayName": "血氧飽和度 8",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp9",
+      "displayName": "收縮壓 9",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp9",
+      "displayName": "舒張壓 9",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse9",
+      "displayName": "脈搏 9",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper9",
+      "displayName": "體溫 9",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe9",
+      "displayName": "呼吸速率 9",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo29",
+      "displayName": "血氧飽和度 9",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_hbp10",
+      "displayName": "收縮壓 10",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_lbp10",
+      "displayName": "舒張壓 10",
+      "type": "numeric",
+      "unit": "mmHg",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_pulse10",
+      "displayName": "脈搏 10",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_temper10",
+      "displayName": "體溫 10",
+      "type": "numeric",
+      "unit": "°C",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_breathe10",
+      "displayName": "呼吸速率 10",
+      "type": "numeric",
+      "unit": "次/分",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "VS_spo210",
+      "displayName": "血氧飽和度 10",
+      "type": "numeric",
+      "unit": "%",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "生命徵象"
+    },
+    {
+      "name": "LAB_ALP",
+      "displayName": "ALP",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_APTT",
+      "displayName": "APTT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_ATYLYM",
+      "displayName": "ATYLYM",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_BAND",
+      "displayName": "BAND",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_BASO",
+      "displayName": "BASO",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_BLAST",
+      "displayName": "BLAST",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_BUN",
+      "displayName": "BUN",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_CREA",
+      "displayName": "CREA",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_CRPP",
+      "displayName": "CRPP",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_DBIL",
+      "displayName": "DBIL",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_EGFR",
+      "displayName": "EGFR",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_EOSINO",
+      "displayName": "EOSINO",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_GGT",
+      "displayName": "GGT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_GOT",
+      "displayName": "GOT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_GPT",
+      "displayName": "GPT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_HCT",
+      "displayName": "HCT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_HGB",
+      "displayName": "HGB",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_INR",
+      "displayName": "INR",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_LACT",
+      "displayName": "LACT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_LDH",
+      "displayName": "LDH",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_LYM",
+      "displayName": "LYM",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MCH",
+      "displayName": "MCH",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MCHC",
+      "displayName": "MCHC",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MCV",
+      "displayName": "MCV",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_META",
+      "displayName": "META",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MG",
+      "displayName": "MG",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MONO",
+      "displayName": "MONO",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_MYELO",
+      "displayName": "MYELO",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_NA",
+      "displayName": "NA",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_NRBC",
+      "displayName": "NRBC",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_PLATE",
+      "displayName": "PLATE",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_PROMYE",
+      "displayName": "PROMYE",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_PT",
+      "displayName": "PT",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_RBC",
+      "displayName": "RBC",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_RDW",
+      "displayName": "RDW",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_SEG",
+      "displayName": "SEG",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_TBIL",
+      "displayName": "TBIL",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "LAB_WBC",
+      "displayName": "WBC",
+      "type": "numeric",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "檢驗結果"
+    },
+    {
+      "name": "psex",
+      "displayName": "性別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "1",
+        "2"
+      ],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "ER_hemgtype",
+      "displayName": "急診就醫類別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "ER_hintype",
+      "displayName": "來診方式代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gcschang",
+      "displayName": "GCS 變化代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_systemid",
+      "displayName": "檢傷分類系統代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_ccompid",
+      "displayName": "主訴代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_triageid",
+      "displayName": "檢傷級別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_etgcse",
+      "displayName": "GCS 睜眼代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_etgcsv",
+      "displayName": "GCS 語言代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_etgcsm",
+      "displayName": "GCS 動作代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn1",
+      "displayName": "檢傷判定代碼 1",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn2",
+      "displayName": "檢傷判定代碼 2",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn3",
+      "displayName": "檢傷判定代碼 3",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn4",
+      "displayName": "檢傷判定代碼 4",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn5",
+      "displayName": "檢傷判定代碼 5",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn6",
+      "displayName": "檢傷判定代碼 6",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn7",
+      "displayName": "檢傷判定代碼 7",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn8",
+      "displayName": "檢傷判定代碼 8",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn9",
+      "displayName": "檢傷判定代碼 9",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn10",
+      "displayName": "檢傷判定代碼 10",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn11",
+      "displayName": "檢傷判定代碼 11",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn12",
+      "displayName": "檢傷判定代碼 12",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn13",
+      "displayName": "檢傷判定代碼 13",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "TRI_gturn14",
+      "displayName": "檢傷判定代碼 14",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "ER_hsect",
+      "displayName": "急診科別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "基本與檢傷"
+    },
+    {
+      "name": "ER_hicd10_0",
+      "displayName": "急診主診斷 ICD-10-CM",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "診斷資訊"
+    },
+    {
+      "name": "PROC_transfusion",
+      "displayName": "輸血",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "處置紀錄"
+    },
+    {
+      "name": "PROC_intub",
+      "displayName": "氣管插管",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "處置紀錄"
+    },
+    {
+      "name": "PROC_endo",
+      "displayName": "內視鏡代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "處置紀錄"
+    },
+    {
+      "name": "PROC_chestintub",
+      "displayName": "胸管置入",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "處置紀錄"
+    },
+    {
+      "name": "IMG_chestXray",
+      "displayName": "胸部 X 光",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "IMG_Xray",
+      "displayName": "X 光",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "IMG_CT",
+      "displayName": "電腦斷層 CT",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "IMG_MRI",
+      "displayName": "磁振造影 MRI",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "IMG_ECG",
+      "displayName": "心電圖 ECG",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "IMG_SONO",
+      "displayName": "超音波",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "影像與檢查"
+    },
+    {
+      "name": "orcatgy",
+      "displayName": "會診類別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "會診紀錄"
+    },
+    {
+      "name": "orfreqn",
+      "displayName": "會診頻次代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "會診紀錄"
+    },
+    {
+      "name": "orclsect",
+      "displayName": "會診科別代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "會診紀錄"
+    },
+    {
+      "name": "orselect",
+      "displayName": "會診選項代碼",
+      "type": "categorical",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [],
+      "group": "會診紀錄"
+    },
+    {
+      "name": "consult",
+      "displayName": "會診指示",
+      "type": "binary",
+      "unit": "",
+      "required": true,
+      "allowMissing": true,
+      "options": [
+        "0",
+        "1"
+      ],
+      "group": "會診紀錄"
+    }
+  ],
+  "capabilities": {
+    "singlePrediction": true,
+    "batchPrediction": true,
+    "probability": true,
+    "explanation": true,
+    "explanationKind": "shap",
+    "routing": false,
+    "ensemble": false,
+    "multipleThresholds": false
+  }
+}

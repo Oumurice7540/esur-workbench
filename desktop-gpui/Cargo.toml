@@ -1,0 +1,53 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/esur-core",
+    "crates/esur-platform",
+    "crates/esur-profiler",
+    "crates/esur-runtime",
+    "crates/esur-data",
+    "crates/esur-model",
+    "crates/esur-flow",
+    "crates/esur-charts",
+    "crates/esur-training",
+    "crates/esur-assistant",
+    "crates/esur-ui",
+    "crates/esur-app",
+]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+anyhow = "1.0.105"
+chrono = { version = "0.4.46", features = ["serde"] }
+crossbeam-channel = "0.5.17"
+flate2 = "1.1.11"
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
+parking_lot = "0.12.5"
+quick-xml = "=0.42.0"
+rayon = "1.12.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+thiserror = "2.0.21"
+uuid = { version = "1.29.3", features = ["v4"] }
+
+esur-core = { path = "crates/esur-core" }
+esur-platform = { path = "crates/esur-platform" }
+esur-runtime = { path = "crates/esur-runtime" }
+esur-data = { path = "crates/esur-data" }
+esur-model = { path = "crates/esur-model" }
+esur-flow = { path = "crates/esur-flow" }
+esur-charts = { path = "crates/esur-charts" }
+esur-training = { path = "crates/esur-training" }
+esur-assistant = { path = "crates/esur-assistant" }
+esur-ui = { path = "crates/esur-ui" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

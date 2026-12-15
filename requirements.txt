@@ -1,0 +1,15 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+openpyxl==3.1.5
+optuna==5.0.0
+deepagents==0.7.44
+matplotlib==3.11.2
+Pillow==12.3.0
+pypdfium2==5.15.2
+packaging==26.3
+pydantic==2.14.4
+lightgbm==4.7.0
+xgboost==3.4.1

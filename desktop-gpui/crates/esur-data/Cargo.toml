@@ -1,0 +1,15 @@
+[package]
+name = "esur-data"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+esur-platform = { workspace = true }
+flate2 = { workspace = true }
+quick-xml = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+esur-core = { workspace = true }

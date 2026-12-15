@@ -1,0 +1,10 @@
+[package]
+name = "esur-ui"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+esur-core = { workspace = true }
+gpui = { workspace = true }
+anyhow = { workspace = true }

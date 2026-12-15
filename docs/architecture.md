@@ -8,6 +8,9 @@ flowchart TD
   A --> C[esur-runtime]
   C <-->|JSON Lines| D[esur_gpui_worker.py]
   D --> E[backend/backend.py]
+  I[Electron / React] --> J[Preload and main process]
+  J <--> K[PythonBridge]
+  K <-->|JSON Lines| E
   E --> F[esur_desktop / model_runtime]
   E --> G[python-trainer / src]
   A --> H[esur-flow / esur-charts]

@@ -1,0 +1,47 @@
+.archive-dialog { max-width: 650px; }
+.archive-dialog section { padding: 20px; display: grid; gap: 10px; }
+.archive-dialog dl { display: grid; grid-template-columns: 105px minmax(0,1fr); gap: 10px; margin: 6px 0; }
+.archive-dialog dt { color: var(--muted); }
+.archive-dialog dd { margin: 0; overflow-wrap: anywhere; }
+.archive-match { background: var(--warn-surface); color: var(--warm); border-radius: 6px; padding: 10px; }
+.archive-dialog footer { display: flex; justify-content: flex-end; gap: 8px; }
+.content:has(.tune) { max-width: 1220px; }
+.tune, .tune fieldset { display: grid; grid-template-columns: minmax(0,1fr); gap: 13px; font-size: 13px; min-width: 0; }
+.tune fieldset { margin: 0; padding: 0; border: none; }
+.tune-row { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.tune-row label { display: grid; gap: 5px; max-width: 100%; font-weight: 600; }
+.tune-row label:first-child { flex: 1; min-width: min(100%,170px); }
+.tune-row p { align-self: center; }
+.tune :is(select,input:not([type=range],[type=checkbox])) { max-width: 100%; min-width: 0; padding: 7px; min-height: 36px; font-weight: 400; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.tune-row label:not(:first-child) input { width: 85px; }
+.tune-check { display: flex; align-items: center; gap: 6px; }
+.tune input { accent-color: var(--teal); }
+.tune-limits { display: grid; gap: 6px; }
+.tune-limits > div { display: grid; grid-template-columns: 155px minmax(80px,1fr) 190px minmax(100px,auto); align-items: center; gap: 10px; padding: 7px; border: 1px solid var(--line); border-radius: 9px; }
+.tune-limits > div[data-current=true] { background: var(--brand-pale); border-color: var(--teal); }
+.tune-limits button { border: none; padding: 3px; justify-content: start; }
+.tune-limits small { color: var(--muted); overflow-wrap: anywhere; }
+.tune-grid { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(330px,1fr); gap: 18px; align-items: center; font-variant-numeric: tabular-nums; }
+.tune-grid[aria-busy=true] { opacity: .7; }
+.tune-curve { margin-top: 12px; }
+.tune-curve > div { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; font-weight: bold; }
+.tune-curve .f1 { color: var(--teal); }
+.tune-curve .precision { color: var(--location-gold); }
+.tune-curve .recall { color: #9775db; }
+.tune-curve svg { cursor: crosshair; width: 100%; margin: 10px 0; }
+.tune-curve line { stroke: var(--line); }
+.tune-curve .marker { stroke: var(--ink); stroke-dasharray: 5 3; }
+.tune-curve .cursor { stroke: var(--muted); }
+.tune-curve text { fill: var(--muted); font-size: 14px; }
+.tune-curve polyline { stroke: currentColor; fill: none; stroke-width: 2.5; }
+.tune-curve polyline.f1 { stroke-width: 4; }
+.tune-compare table { border-collapse: collapse; width: 100%; }
+.tune-compare :is(td, th) { text-align: right; border-bottom: 1px solid var(--line); padding: 5px; }
+.tune-compare :is(td, th):first-child { text-align: left; }
+.tune-matrix { margin-top: 12px; }
+.tune-matrix .ok { background: var(--brand-pale); }
+.tune-matrix .err { background: var(--warn-surface); }
+@container (max-width: 740px) {
+  .tune-grid { grid-template-columns: minmax(0,1fr); }
+  .tune-limits > div { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+}

@@ -1,4 +1,10 @@
-# GPUI 與 Python Worker 通訊
+# 桌面通訊契約
+
+## Electron
+
+React 透過 [preload](../desktop-electron/electron/preload.ts) 呼叫主程序。主程序的 [PythonBridge](../desktop-electron/electron/python-bridge.ts) 直接啟動 backend/backend.py，逐行送出 JSON，例如 `{"id":1,"method":"info","params":{}}`。依數字 id 配對 result 或 error。無 id 且帶有 event 的訊息交給事件處理器。請同步核對 [TypeScript 型別](../desktop-electron/shared/api.ts)。
+
+## GPUI 與 Python Worker 通訊
 
 [返回開發入口](../AGENTS.md) · [Rust 型別](../desktop-gpui/crates/esur-runtime/src/protocol.rs) · [Python 分派](../desktop-gpui/python/esur_gpui_worker.py)
 

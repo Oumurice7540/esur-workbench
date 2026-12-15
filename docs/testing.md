@@ -4,7 +4,11 @@
 
 在儲存庫根目錄執行。先依 [README](../README.md) 建立 Python 環境。選擇與修改路徑相關的測試，記錄通過、失敗、略過及未執行的項目。
 
-## Worker 與人工單筆
+## Electron
+
+依 [Electron 測試指令](../desktop-electron/README.md) 先建置，再驗證全新設定檔、人工預測及 SHAP。修改共用後端時同時執行下方 GPUI 測試。
+
+## GPUI Worker 與人工單筆
 
 ```powershell
 .\.venv\Scripts\python.exe tests\smoke.py

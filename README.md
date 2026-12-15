@@ -1,14 +1,31 @@
 # ESUR Workbench
 
-Windows 原生桌面工作台。Rust 與 GPUI 管理資料表、模型封裝、流程畫布及操作狀態。Python 常駐程序透過 JSON IPC 提供資料處理、訓練和推論。
+Windows 機器學習工作台。兩套桌面介面共用 [Python 後端](backend/backend.py)，各自管理工作區與通訊協定。
+
+| 版本 | 開發依賴 | 啟動入口 |
+|---|---|---|
+| [GPUI](desktop-gpui) | Rust、Windows SDK、Python | [Start-ESUR-GPUI.cmd](Start-ESUR-GPUI.cmd) |
+| [Electron](desktop-electron/README.md) | Node.js、React、TypeScript、Python | [Start-ESUR-Electron.cmd](Start-ESUR-Electron.cmd) |
 
 ## 新成員與 AI Agent
 
-先讀 [AGENTS.md](AGENTS.md)，按任務找到原始碼。私人庫需要已授權的 GitHub 連線或本機工作副本。
+先讀 [AGENTS.md](AGENTS.md)，按任務找到原始碼。公開原始碼可直接閱讀。推送變更仍需寫入權限。
 
 [架構圖](docs/architecture.md) · [安裝與協作](docs/development.md) · [IPC 請求範例](docs/api-contracts.md) · [回歸測試](docs/testing.md) · [待辦與交接](docs/roadmap.md)
 
-## 開發環境
+## Electron 快速啟動
+
+在 Windows 安裝 Python 3.13 與 Node.js 24。於儲存庫根目錄執行下列指令。若已建立共用虛擬環境，可直接執行最後一行。
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\Start-ESUR-Electron.cmd
+```
+
+初次啟動需要連網安裝 npm 套件與 Electron 執行檔。詳見 [Electron 建置與測試](desktop-electron/README.md)。
+
+## GPUI 開發環境
 
 使用 Windows x64、Python 3.13、Rust stable（Edition 2024）。準備對應的 Windows 編譯工具鏈、Windows SDK 與 fxc.exe。專案中未附編譯器。若 GPUI 找不到 fxc，請將 GPUI_FXC_PATH 指向該檔案。首次安裝需要網路，建議將工作目錄放在短路徑。
 
@@ -36,7 +53,7 @@ cargo check --manifest-path desktop-gpui/Cargo.toml --workspace --tests --locked
 | [examples](examples) | 人工測試表格及三個合成模型封裝 |
 | [resources/reference](resources/reference) | 公開 ICD-10-CM 參照，內容雜湊見 esur_desktop/contract.py |
 
-首次呼叫後端會將缺少的參照檔複製到本機 ESURWorkbench 的 reference 目錄。舊版環境變數名稱仍保留以相容既有服務。此版本不需安裝 Electron、Node.js 或 Qt。
+首次呼叫後端會將缺少的參照檔複製到本機 ESURWorkbench 的 reference 目錄。舊版環境變數名稱仍保留以相容既有服務。單獨執行 GPUI 不需要 Node.js。兩個版本都不需要 Qt。
 
 ## 驗證
 
@@ -56,4 +73,4 @@ cargo test --manifest-path desktop-gpui/Cargo.toml --locked -p esur-runtime --te
 - [團隊重構手冊](docs/團隊重構手冊_合訂本.pdf)
 - [其他分冊](docs) 與 [協作規範](CONTRIBUTING.md)
 
-PDF 記錄拆分前的架構及重構提案。文件內提到的 desktop-electron/backend.py 已在此版本移至 backend/backend.py。舊版雙入口比較僅供遷移參考。驗收案例為測試規格，實際通過範圍以執行紀錄為準。
+PDF 記錄拆分前的架構及重構提案。文件內提到的 desktop-electron/backend.py 已在此版本移至 backend/backend.py。兩個桌面入口均使用此共用後端。驗收案例為測試規格，實際通過範圍以執行紀錄為準。

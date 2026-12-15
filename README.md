@@ -2,6 +2,12 @@
 
 Windows 原生桌面工作台。Rust 與 GPUI 管理資料表、模型封裝、流程畫布及操作狀態。Python 常駐程序透過 JSON IPC 提供資料處理、訓練和推論。
 
+## 新成員與 AI Agent
+
+先讀 [AGENTS.md](AGENTS.md)，按任務找到原始碼。私人庫需要已授權的 GitHub 連線或本機工作副本。
+
+[架構圖](docs/architecture.md) · [安裝與協作](docs/development.md) · [IPC 請求範例](docs/api-contracts.md) · [回歸測試](docs/testing.md) · [待辦與交接](docs/roadmap.md)
+
 ## 開發環境
 
 使用 Windows x64、Python 3.13、Rust stable（Edition 2024）。準備對應的 Windows 編譯工具鏈、Windows SDK 與 fxc.exe。專案中未附編譯器。若 GPUI 找不到 fxc，請將 GPUI_FXC_PATH 指向該檔案。首次安裝需要網路，建議將工作目錄放在短路徑。
